@@ -15,18 +15,6 @@ Finora provides an interactive dashboard that gives users a clearer overview of 
 - **Theme Customisation** – Switch between light and dark modes.
 - **Responsive Interface** – Access the application through different screen sizes.
 
-## Screenshots
-
-_Add screenshots of your application here._
-
-| Dashboard | Transactions |
-|---|---|
-| Add dashboard screenshot | Add transactions screenshot |
-
-| Savings Goals | Settings |
-|---|---|
-| Add savings screenshot | Add settings screenshot |
-
 ## Technology Stack
 
 **Frontend**
