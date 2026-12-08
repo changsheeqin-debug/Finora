@@ -15,6 +15,18 @@ Finora provides an interactive dashboard that gives users a clearer overview of 
 - **Theme Customisation** – Switch between light and dark modes.
 - **Responsive Interface** – Access the application through different screen sizes.
 
+## Screenshots
+
+_Add screenshots of your application here._
+
+| Dashboard | Transactions |
+|---|---|
+| Add dashboard screenshot | Add transactions screenshot |
+
+| Savings Goals | Settings |
+|---|---|
+| Add savings screenshot | Add settings screenshot |
+
 ## Technology Stack
 
 **Frontend**
@@ -75,50 +87,52 @@ npm install
 
 _Change the folder names above if your actual project structure is different._
 
-3. Configure environment variables
+### 3. Configure environment variables
 
-Create the required .env files for the frontend and backend.
+Create the required `.env` files for the frontend and backend.
 
 Configure your database connection and other required settings according to the backend configuration.
 
 For password reset functionality, configure:
 
+```env
 SMTP_HOST=
 SMTP_PORT=
 SMTP_USER=
 SMTP_PASSWORD=
 SMTP_FROM=
 FRONTEND_URL=http://localhost:5173
+```
 
 Do not commit actual credentials or passwords to GitHub.
 
-4. Set up the database
+### 4. Set up the database
 
 Create the Finora MySQL database and import the database schema.
 
 Apply the password reset migration:
 
+```sql
 SOURCE database/migrations/20261104_create_password_reset_tokens.sql;
+```
 
-5. Run the application
+### 5. Run the application
 
-Start the frontend and backend using the development scripts defined in their respective package.json files.
+Start the frontend and backend using the development scripts defined in their respective `package.json` files.
 
-Future Improvements
+## Future Improvements
 
-Budget planning and spending limits.
+- Budget planning and spending limits.
+- Monthly and yearly financial reports.
+- Export transaction records.
+- More detailed spending analytics.
+- Improved financial insights and recommendations.
 
-Monthly and yearly financial reports.
-
-Export transaction records.
-
-More detailed spending analytics.
-
-Improved financial insights and recommendations.
-
-Project Purpose
+## Project Purpose
 
 This project was developed to strengthen my practical experience in full-stack web development, including frontend development, backend API integration, database management, authentication, and responsive user interface design.
 
-Developed by: Chang Shee Qin
-Project: Finora – Personal Finance Management System
+---
+
+**Developed by:** [Your Name]  
+**Project:** Finora – Personal Finance Management System
