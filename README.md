@@ -1,0 +1,80 @@
+# Finora – Personal Finance Management System
+
+A full-stack personal finance management web application designed to help users track their income and expenses, monitor spending habits, and manage personal savings goals.
+
+Finora provides an interactive dashboard that gives users a clearer overview of their financial activities through visual summaries and transaction records.
+
+## Features
+
+- **Dashboard** – View financial summaries and visualise income, expenses, and spending breakdowns.
+- **Transaction Management** – Add, edit, delete, and manage income and expense records.
+- **Savings Goals** – Create savings goals, monitor progress, and track target amounts.
+- **User Authentication** – Register, log in, and manage user accounts.
+- **Password Reset** – Reset forgotten passwords through email verification links.
+- **Account Management** – Manage user profiles and account settings.
+- **Theme Customisation** – Switch between light and dark modes.
+- **Responsive Interface** – Access the application through different screen sizes.
+
+## Technology Stack
+
+**Frontend**
+- React.js
+- JavaScript
+- HTML5
+- CSS3
+
+**Backend**
+- Node.js
+- Express.js
+- RESTful APIs
+
+**Database**
+- MySQL
+
+**Tools**
+- Git
+- GitHub
+- Visual Studio Code
+- MySQL Workbench
+
+## System Architecture
+
+Finora follows a client-server architecture:
+
+1. **Frontend:** React handles the user interface and user interactions.
+2. **Backend:** Node.js and Express.js process requests and provide RESTful API endpoints.
+3. **Database:** MySQL stores user accounts, transactions, savings goals, and related information.
+
+## Installation and Setup
+
+### Prerequisites
+- Node.js and npm
+- MySQL Server
+- Git
+
+### 1. Clone the repository
+
+```bash
+git clone <your-github-repository-url>
+cd finora
+```
+
+### 2. Install dependencies
+
+Install the frontend and backend dependencies separately:
+
+```bash
+cd frontend
+npm install
+```
+
+```bash
+cd ../backend
+npm install
+```
+
+_Change the folder names above if your actual project structure is different._
+
+### 3. Configure environment variables
+
+Create the required
