@@ -122,5 +122,5 @@ This project was developed to strengthen my practical experience in full-stack w
 
 ---
 
-**Developed by:** [Your Name]  
+**Developed by:** Chang Shee Qin
 **Project:** Finora – Personal Finance Management System
